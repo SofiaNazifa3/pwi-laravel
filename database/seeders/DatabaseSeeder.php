@@ -14,6 +14,9 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        // \App\Models\User::factory(10)->create();
+        // Panggil seeder produk di sini
+        $this->call([
+            ProductSeeder::class, // Sesuaikan dengan nama seeder produk kamu
+        ]);
     }
 }

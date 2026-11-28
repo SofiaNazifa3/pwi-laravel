@@ -1,9 +1,7 @@
 {{-- STYLE CSS --}}
 <style>
     .footer {
-        position: absolute;
-        bottom: 0;
-        right: 0;
+        margin-top: 24px;
         height: 50px;
         width: 100%;
         background-color: aqua;

@@ -8,4 +8,8 @@ use Illuminate\Database\Eloquent\Model;
 class CategoryProduct extends Model
 {
     use HasFactory;
+
+    protected $table = 'category_product';
+    protected $primaryKey = 'id_category';
+    protected $guarded = ['id_category'];
 }

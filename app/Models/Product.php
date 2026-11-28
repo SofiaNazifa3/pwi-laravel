@@ -10,11 +10,12 @@ class Product extends Model
     use HasFactory;
 
     protected $table = 'products';
-    protected $primaryKey = 'id';
+    protected $primaryKey = 'id_product';
     protected $fillable = [
         'name_product',
         'stock_product',
         'price_product',
-        'desc_product'
+        'desc_product',
+        'id_category',
     ];
 }

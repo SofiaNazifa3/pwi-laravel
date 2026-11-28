@@ -14,11 +14,12 @@ return new class extends Migration
     public function up()
     {
         Schema::create('products', function (Blueprint $table) {
-            $table->id();
+            $table->id('id_product');
             $table->string('name_product');
             $table->integer('stock_product');
             $table->decimal('price_product', 12, 2);
             $table->text('desc_product');
+            $table->foreignId('id_category')->constrained('category_product', 'id_category');
             $table->timestamps();
         });
     }
